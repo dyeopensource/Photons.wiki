@@ -1,6 +1,6 @@
 Welcome to the Photons wiki!
 
-Photons is a utility for archiving and organizing media files.
+Photons is a cross platform utility for archiving and organizing media files.
 
 The main aim is to reduce redundancy of files backed up. (If someone saves the content of an SD file to a folder, and another time to another, maybe there are files copied several times, using unnecessary disk space.)
 
