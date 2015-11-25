@@ -1,1 +1,1 @@
-https://github.com/dyeopensource/Photons/blob/master/Photons/photons.jar
+https://github.com/dyeopensource/Photons/blob/master/Photons/photons.jar?raw=true
